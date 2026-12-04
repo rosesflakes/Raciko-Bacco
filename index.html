@@ -1,0 +1,702 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0E0F11">
+
+  <title>RACIKO BACCO | Official Directory</title>
+  <meta name="description" content="Direktori informasi RACIKO BACCO mengenai kategori produk, aksesori, dan layanan.">
+
+  <style>
+    :root {
+      --black: #0E0F11;
+      --charcoal: #23272C;
+      --grey: #6F7780;
+      --silver: #C7CDD2;
+      --ivory: #F3F1EC;
+      --white: #FAF9F6;
+      --stone: #B7ACA0;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--ivory);
+      color: var(--black);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    /* HEADER */
+
+    header {
+      background: var(--black);
+      color: var(--ivory);
+      padding: 22px 0;
+      border-bottom: 1px solid #34383D;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .brand {
+      font-family: Georgia, serif;
+      font-size: 23px;
+      letter-spacing: 3px;
+      font-weight: bold;
+    }
+
+    .brand span {
+      color: var(--stone);
+    }
+
+    nav {
+      display: flex;
+      gap: 25px;
+      font-size: 12px;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      color: var(--silver);
+    }
+
+    nav a:hover {
+      color: var(--stone);
+    }
+
+    /* HERO */
+
+    .hero {
+      background: var(--black);
+      color: var(--ivory);
+      padding: 105px 0 100px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      color: var(--stone);
+      font-size: 11px;
+      letter-spacing: 4px;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 {
+      font-family: Georgia, serif;
+      font-size: clamp(38px, 7vw, 76px);
+      font-weight: normal;
+      letter-spacing: 5px;
+      margin-bottom: 18px;
+    }
+
+    .hero p {
+      color: var(--silver);
+      max-width: 520px;
+      margin: auto;
+      font-size: 14px;
+    }
+
+    .hero-line {
+      width: 65px;
+      height: 2px;
+      background: var(--stone);
+      margin: 30px auto;
+    }
+
+    .hero-note {
+      color: var(--silver);
+      font-size: 10px;
+      letter-spacing: 2px;
+    }
+
+    /* SECTIONS */
+
+    section {
+      padding: 75px 0;
+    }
+
+    .section-heading {
+      margin-bottom: 35px;
+    }
+
+    .section-heading small {
+      color: var(--grey);
+      letter-spacing: 3px;
+      font-size: 10px;
+    }
+
+    .section-heading h2 {
+      font-family: Georgia, serif;
+      font-size: 34px;
+      font-weight: normal;
+      margin-top: 8px;
+    }
+
+    .section-heading p {
+      color: var(--grey);
+      font-size: 13px;
+      margin-top: 8px;
+    }
+
+    /* CATALOG */
+
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .catalog-card {
+      background: var(--white);
+      border: 1px solid var(--silver);
+      padding: 30px 24px;
+      min-height: 210px;
+      transition: border-color .2s;
+    }
+
+    .catalog-card:hover {
+      border-color: var(--stone);
+    }
+
+    .card-number {
+      color: var(--stone);
+      font-family: Georgia, serif;
+      font-size: 25px;
+    }
+
+    .catalog-card h3 {
+      font-family: Georgia, serif;
+      font-size: 20px;
+      font-weight: normal;
+      margin: 18px 0 10px;
+    }
+
+    .catalog-card p {
+      color: var(--grey);
+      font-size: 12px;
+    }
+
+    /* ACCESSORIES */
+
+    .accessories {
+      background: var(--black);
+      color: var(--ivory);
+    }
+
+    .accessories .section-heading small {
+      color: var(--stone);
+    }
+
+    .accessories .section-heading p {
+      color: var(--silver);
+    }
+
+    .accessory-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0 35px;
+    }
+
+    .accessory-item {
+      padding: 22px 0;
+      border-bottom: 1px solid #41464B;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: Georgia, serif;
+      font-size: 18px;
+    }
+
+    .accessory-item span {
+      color: var(--stone);
+      font-size: 12px;
+    }
+
+    /* SERVICES */
+
+    .service-box {
+      background: var(--white);
+      border: 1px solid var(--silver);
+      padding: 35px;
+      max-width: 550px;
+    }
+
+    .service-box h3 {
+      font-family: Georgia, serif;
+      font-weight: normal;
+      font-size: 24px;
+      margin-bottom: 12px;
+    }
+
+    .service-box p {
+      color: var(--grey);
+      font-size: 13px;
+    }
+
+    /* CONTACT */
+
+    .contact {
+      background: #E5E2DC;
+      text-align: center;
+    }
+
+    .contact h2 {
+      font-family: Georgia, serif;
+      font-size: 32px;
+      font-weight: normal;
+    }
+
+    .contact p {
+      color: var(--grey);
+      font-size: 13px;
+      margin: 12px 0 25px;
+    }
+
+    .contact-button {
+      display: inline-block;
+      background: var(--black);
+      color: var(--ivory);
+      padding: 14px 28px;
+      font-size: 11px;
+      letter-spacing: 2px;
+      border: 1px solid var(--black);
+    }
+
+    .contact-button:hover {
+      background: var(--charcoal);
+    }
+
+    /* FOOTER */
+
+    footer {
+      background: var(--black);
+      color: var(--silver);
+      padding: 35px 0;
+      text-align: center;
+      font-size: 11px;
+    }
+
+    footer .footer-brand {
+      font-family: Georgia, serif;
+      color: var(--ivory);
+      font-size: 19px;
+      letter-spacing: 3px;
+      margin-bottom: 12px;
+    }
+
+    .health-warning {
+      border-top: 1px solid #41464B;
+      margin-top: 25px;
+      padding-top: 20px;
+      color: var(--silver);
+      font-size: 11px;
+    }
+
+    /* AGE GATE */
+
+    .age-gate {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: var(--black);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .age-card {
+      background: var(--ivory);
+      color: var(--black);
+      width: 100%;
+      max-width: 430px;
+      padding: 42px 32px;
+      text-align: center;
+    }
+
+    .age-brand {
+      font-family: Georgia, serif;
+      font-size: 25px;
+      letter-spacing: 3px;
+      margin-bottom: 30px;
+    }
+
+    .age-card h2 {
+      font-family: Georgia, serif;
+      font-weight: normal;
+      font-size: 27px;
+      margin-bottom: 12px;
+    }
+
+    .age-card p {
+      color: var(--grey);
+      font-size: 12px;
+      margin-bottom: 22px;
+    }
+
+    .age-card input {
+      width: 100%;
+      padding: 14px;
+      background: var(--white);
+      border: 1px solid var(--silver);
+      color: var(--black);
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .age-card button {
+      width: 100%;
+      background: var(--black);
+      color: var(--ivory);
+      padding: 15px;
+      border: none;
+      cursor: pointer;
+      letter-spacing: 1px;
+      font-size: 11px;
+    }
+
+    .age-card button:hover {
+      background: var(--charcoal);
+    }
+
+    #age-message {
+      color: #8B3434;
+      margin-top: 15px;
+      font-size: 12px;
+    }
+
+    .age-disclaimer {
+      font-size: 10px !important;
+      margin-top: 22px;
+      margin-bottom: 0 !important;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 700px) {
+      nav {
+        display: none;
+      }
+
+      .hero {
+        padding: 75px 0;
+      }
+
+      .catalog-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .accessory-list {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 55px 0;
+      }
+
+      .section-heading h2 {
+        font-size: 29px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- AGE GATE -->
+  <div class="age-gate" id="age-gate">
+    <div class="age-card">
+      <div class="age-brand">RACIKO BACCO</div>
+
+      <h2>Age Declaration</h2>
+
+      <p>
+        Silakan masukkan tanggal lahir untuk menyatakan
+        apakah Anda telah berusia 21 tahun atau lebih.
+      </p>
+
+      <form id="age-form">
+        <input
+          type="date"
+          id="birth-date"
+          required
+          aria-label="Tanggal lahir"
+        >
+
+        <button type="submit">
+          SUBMIT DATE OF BIRTH
+        </button>
+      </form>
+
+      <div id="age-message" role="alert"></div>
+
+      <p class="age-disclaimer">
+        Tanggal lahir hanya digunakan untuk pemeriksaan
+        mandiri di browser dan tidak disimpan.
+        Ini bukan verifikasi identitas.
+      </p>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand">
+        RACIKO <span>BACCO</span>
+      </a>
+
+      <nav>
+        <a href="#home">HOME</a>
+        <a href="#products">PRODUCTS</a>
+        <a href="#accessories">ACCESSORIES</a>
+        <a href="#services">SERVICES</a>
+        <a href="#contact">CONTACT</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <div class="hero" id="home">
+      <div class="container">
+        <div class="eyebrow">OFFICIAL INFORMATION DIRECTORY</div>
+
+        <h1>RACIKO BACCO</h1>
+
+        <div class="hero-line"></div>
+
+        <p>
+          Direktori informasi mengenai kategori produk,
+          aksesori, dan layanan RACIKO BACCO.
+        </p>
+
+        <div class="hero-line"></div>
+
+        <div class="hero-note">
+          PRODUCTS · ACCESSORIES · SERVICES
+        </div>
+      </div>
+    </div>
+
+    <!-- PRODUCTS -->
+    <section id="products">
+      <div class="container">
+        <div class="section-heading">
+          <small>01 / PRODUCT DIRECTORY</small>
+          <h2>Product Categories</h2>
+          <p>Daftar kategori produk dan informasi terkait.</p>
+        </div>
+
+        <div class="catalog-grid">
+
+          <article class="catalog-card">
+            <div class="card-number">01</div>
+            <h3>Tobacco Packaging</h3>
+            <p>Kategori informasi tembakau kemasan.</p>
+          </article>
+
+          <article class="catalog-card">
+            <div class="card-number">02</div>
+            <h3>Rolling Kit</h3>
+            <p>Kategori informasi paket perlengkapan linting.</p>
+          </article>
+
+          <article class="catalog-card">
+            <div class="card-number">03</div>
+            <h3>Ready-made Products</h3>
+            <p>Kategori informasi produk tembakau siap pakai.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ACCESSORIES -->
+    <section class="accessories" id="accessories">
+      <div class="container">
+
+        <div class="section-heading">
+          <small>02 / ACCESSORY DIRECTORY</small>
+          <h2>Accessories</h2>
+          <p>Daftar kategori perlengkapan.</p>
+        </div>
+
+        <div class="accessory-list">
+          <div class="accessory-item">
+            Rolling Paper <span>01</span>
+          </div>
+
+          <div class="accessory-item">
+            Rolling Tools <span>02</span>
+          </div>
+
+          <div class="accessory-item">
+            Filters <span>03</span>
+          </div>
+
+          <div class="accessory-item">
+            Other Accessories <span>04</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <div class="container">
+
+        <div class="section-heading">
+          <small>03 / SERVICE DIRECTORY</small>
+          <h2>Services</h2>
+          <p>Informasi kategori layanan.</p>
+        </div>
+
+        <div class="service-box">
+          <h3>Rolling Service</h3>
+          <p>
+            Informasi mengenai kategori jasa melinting
+            yang tercantum dalam direktori.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="eyebrow">CONTACT INFORMATION</div>
+
+        <h2>RACIKO BACCO</h2>
+
+        <p>
+          Informasi kontak pengelola akan tersedia di sini.
+        </p>
+
+        <a class="contact-button" href="#contact">
+          CONTACT DIRECTORY
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+
+      <div class="footer-brand">RACIKO BACCO</div>
+
+      <p>Official Information Directory</p>
+
+      <div class="health-warning">
+        PERINGATAN KESEHATAN
+
+        <p>
+          Merokok dan paparan asap rokok berbahaya
+          bagi kesehatan. Produk tembakau mengandung
+          zat adiktif.
+        </p>
+
+        <p style="margin-top:12px">
+          Situs ini merupakan direktori informasi,
+          bukan sarana transaksi daring.
+        </p>
+      </div>
+
+      <p style="margin-top:25px">
+        © 2026 RACIKO BACCO. All rights reserved.
+      </p>
+
+    </div>
+  </footer>
+
+  <script>
+    // AGE DECLARATION
+    const gate = document.getElementById("age-gate");
+    const form = document.getElementById("age-form");
+    const birthInput = document.getElementById("birth-date");
+    const message = document.getElementById("age-message");
+
+    // Set maximum date to today
+    const today = new Date();
+    const localToday = new Date(
+      today.getTime() - today.getTimezoneOffset() * 60000
+    ).toISOString().split("T")[0];
+
+    birthInput.max = localToday;
+
+    // Keep the gate visible until a declaration is made
+    if (sessionStorage.getItem("rb_age_declaration") === "passed") {
+      gate.hidden = true;
+    }
+
+    form.addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      const value = birthInput.value;
+
+      if (!value) {
+        message.textContent = "Masukkan tanggal lahir terlebih dahulu.";
+        return;
+      }
+
+      const birth = new Date(value + "T00:00:00");
+
+      if (isNaN(birth.getTime()) || birth > today) {
+        message.textContent = "Tanggal lahir tidak valid.";
+        return;
+      }
+
+      let age = today.getFullYear() - birth.getFullYear();
+
+      const monthDifference = today.getMonth() - birth.getMonth();
+
+      if (
+        monthDifference < 0 ||
+        (monthDifference === 0 && today.getDate() < birth.getDate())
+      ) {
+        age--;
+      }
+
+      if (age >= 21) {
+        sessionStorage.setItem("rb_age_declaration", "passed");
+        gate.hidden = true;
+      } else {
+        message.textContent =
+          "Akses tidak tersedia. Situs ini ditujukan bagi pengunjung berusia minimal 21 tahun.";
+      }
+    });
+  </script>
+
+</body>
+</html>

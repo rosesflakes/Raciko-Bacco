@@ -4,7 +4,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#0E0F11">
-
 <title>Raciko Bacco | Crafted Tobacco Experience</title>
 <meta name="description" content="Raciko Bacco. Direktori informasi produk, perlengkapan, dan layanan.">
 
@@ -60,21 +59,15 @@ a {
   margin: auto;
 }
 
-/* =========================
-   TEXTURE BACKGROUND
-========================= */
-
+/* TEXTURE LATAR */
 .light-texture {
   background-color: var(--white);
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 260'%3E%3Cg fill='none' stroke='%23B7ACA0' stroke-opacity='.20' stroke-width='1.1'%3E%3Cpath d='M25 230 C85 165 135 95 225 20'/%3E%3Cpath d='M75 175 C45 169 32 150 42 130 C65 135 83 151 75 175Z'/%3E%3Cpath d='M112 130 C82 123 74 101 88 84 C110 93 123 110 112 130Z'/%3E%3Cpath d='M150 88 C122 80 116 57 131 40 C153 49 163 68 150 88Z'/%3E%3Cpath d='M112 130 C142 126 156 144 148 164 C123 161 109 147 112 130Z'/%3E%3C/g%3E%3C/svg%3E");
+  background-image: url("assets/tobacco-leaf-texture.png");
   background-repeat: repeat;
-  background-size: 260px 260px;
+  background-size: 620px;
 }
 
-/* =========================
-   HEADER
-========================= */
-
+/* HEADER */
 header {
   background: var(--black);
   color: var(--ivory);
@@ -136,10 +129,7 @@ header {
   font-size: 10px;
 }
 
-/* =========================
-   HERO
-========================= */
-
+/* HEADLINE */
 .hero {
   position: relative;
   overflow: hidden;
@@ -149,29 +139,8 @@ header {
   align-items: center;
   justify-content: center;
   background:
-    radial-gradient(
-      ellipse at 15% 80%,
-      rgba(183,172,160,.13),
-      transparent 45%
-    ),
-    radial-gradient(
-      ellipse at 80% 20%,
-      rgba(182,154,101,.10),
-      transparent 40%
-    ),
-    repeating-linear-gradient(
-      125deg,
-      rgba(255,255,255,.025) 0px,
-      rgba(255,255,255,.025) 1px,
-      transparent 1px,
-      transparent 5px
-    ),
-    linear-gradient(
-      120deg,
-      #08090A,
-      #23272C 60%,
-      #111315
-    );
+    linear-gradient(rgba(10,10,10,.35),rgba(10,10,10,.35)),
+    url("assets/tobacco-leaf-texture.png") center/cover no-repeat;
 }
 
 .hero::before {
@@ -210,33 +179,20 @@ header {
 .hero-inner {
   width: 100%;
   text-align: center;
-  padding: 90px 20px;
+  padding: 45px 20px;
   position: relative;
   z-index: 2;
 }
 
-.hero-logo-leaf {
-  width: 39px;
-  height: 39px;
-  margin: 0 auto 19px;
-  color: var(--gold);
-}
-
-.hero h1 {
-  font-family: 'Montserrat', sans-serif;
-  font-size: clamp(29px, 4.3vw, 50px);
-  font-weight: 300;
-  letter-spacing: .13em;
-  color: var(--ivory);
-  line-height: 1.4;
-}
-
-.hero-tagline {
-  color: var(--gold);
-  font-family: 'Montserrat', sans-serif;
-  font-size: 10px;
-  letter-spacing: .27em;
-  margin-top: 19px;
+.hero-brand-image {
+  display: block;
+  width: min(370px, 82vw);
+  max-height: 400px;
+  height: auto;
+  object-fit: contain;
+  margin: 0 auto;
+  border-radius: 4px;
+  box-shadow: 0 18px 60px rgba(0,0,0,.28);
 }
 
 .hero-line {
@@ -246,10 +202,7 @@ header {
   margin: 27px auto 0;
 }
 
-/* =========================
-   SECTION TITLE
-========================= */
-
+/* JUDUL BAGIAN */
 section {
   padding: 82px 0;
 }
@@ -273,16 +226,14 @@ section {
   margin-top: 8px;
 }
 
-/* =========================
-   CATALOG
-========================= */
-
+/* KATALOG */
 .catalog-section {
   background-color: var(--white);
   background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 260'%3E%3Cg fill='none' stroke='%23B7ACA0' stroke-opacity='.20' stroke-width='1.1'%3E%3Cpath d='M25 230 C85 165 135 95 225 20'/%3E%3Cpath d='M75 175 C45 169 32 150 42 130 C65 135 83 151 75 175Z'/%3E%3Cpath d='M112 130 C82 123 74 101 88 84 C110 93 123 110 112 130Z'/%3E%3Cpath d='M150 88 C122 80 116 57 131 40 C153 49 163 68 150 88Z'/%3E%3Cpath d='M112 130 C142 126 156 144 148 164 C123 161 109 147 112 130Z'/%3E%3C/g%3E%3C/svg%3E");
+    linear-gradient(rgba(250,249,246,.91),rgba(250,249,246,.91)),
+    url("assets/tobacco-leaf-texture.png");
   background-repeat: repeat;
-  background-size: 290px 290px;
+  background-size: auto, 620px;
 }
 
 .catalog-top {
@@ -339,10 +290,7 @@ section {
   margin-bottom: 18px;
 }
 
-/* =========================
-   PRODUCT GRID
-========================= */
-
+/* KARTU PRODUK */
 .product-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -360,10 +308,6 @@ section {
   cursor: pointer;
 }
 
-.product-card[hidden] {
-  display: none;
-}
-
 .visual {
   position: relative;
   aspect-ratio: 4 / 5;
@@ -371,12 +315,7 @@ section {
   display: flex;
   justify-content: center;
   align-items: center;
-  background:
-    radial-gradient(
-      ellipse at 50% 30%,
-      #E6E3DD,
-      #B9B8B3 85%
-    );
+  background: radial-gradient(ellipse at center,#44382a,#171512 75%);
   border: 1px solid #DEDDD9;
   border-radius: 23px 7px 23px 7px;
   transition: .35s;
@@ -391,125 +330,29 @@ section {
   color: #9B7B43;
 }
 
-.visual-label {
-  position: absolute;
-  top: 14px;
-  left: 13px;
-  font-size: 8px;
-  letter-spacing: 1.7px;
-  color: #62676B;
+.product-visual {
+  padding: 0 !important;
+  background: radial-gradient(ellipse at center,#44382a,#171512 75%) !important;
 }
 
-.visual-number {
-  position: absolute;
-  bottom: 12px;
-  right: 14px;
-  font-family: 'Montserrat', sans-serif;
-  font-size: 11px;
-  color: #62676B;
-}
-
-.object {
-  position: relative;
-  width: 44%;
-  height: 56%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: linear-gradient(145deg, #FAF9F6, #AEB0B0);
-  border: 1px solid rgba(70,75,80,.35);
-  border-radius: 8px;
-  box-shadow: 12px 20px 35px rgba(0,0,0,.18);
-}
-
-.object::after {
-  content: "RB";
-  font-family: 'Montserrat', sans-serif;
-  font-size: 25px;
-  font-weight: 300;
-  letter-spacing: 3px;
-  color: #77736B;
-}
-
-.visual--dark {
-  background:
-    radial-gradient(
-      ellipse at center,
-      #596067,
-      #30353B 65%,
-      #17191D
-    );
-}
-
-.visual--dark .visual-label,
-.visual--dark .visual-number {
-  color: var(--gold-light);
-}
-
-.visual--dark .object {
-  background: linear-gradient(145deg,#41464C,#17191D);
-  border-color: var(--gold);
-}
-
-.visual--dark .object::after {
-  color: var(--gold);
-}
-
-.visual--paper .object {
-  width: 58%;
-  height: 44%;
-  transform: rotate(-8deg);
-}
-
-.visual--paper .object::after {
-  content: "PAPER";
-  font-size: 11px;
-  letter-spacing: 3px;
-}
-
-.visual--filter .object {
-  width: 28%;
-  height: 63%;
-  border-radius: 20px;
-  background: linear-gradient(90deg,#D6D3CC,#F6F4EF,#BBB8B1);
-}
-
-.visual--filter .object::after {
-  content: "";
+.product-visual img {
   width: 100%;
-  height: 1px;
-  background: var(--gold);
+  height: 100%;
+  object-fit: contain;
+  padding: 14px;
 }
 
-.visual--tool .object {
-  width: 62%;
-  height: 22%;
-  border-radius: 10px;
-  transform: rotate(-12deg);
-  background: linear-gradient(145deg,#D8D8D6,#747C83);
+.product-visual.no-photo {
+  background: linear-gradient(145deg,#30353b,#17191d) !important;
 }
 
-.visual--package .object {
-  width: 55%;
-  height: 48%;
-  background: linear-gradient(145deg,#E4E1D9,#B1ADA5);
-}
-
-.visual--package .object::after {
-  content: "COLLECTION";
+.product-visual.no-photo span,
+.no-photo-message {
+  color: var(--gold-light);
   font-size: 9px;
-  letter-spacing: 2px;
-}
-
-.visual--service .object {
-  background: linear-gradient(145deg,#30353B,#0E0F11);
-  border-color: var(--gold);
-}
-
-.visual--service .object::after {
-  content: "INFO";
-  color: var(--gold);
-  font-size: 13px;
+  letter-spacing: 1.4px;
+  text-align: center;
+  padding: 16px;
 }
 
 .product-info {
@@ -544,10 +387,7 @@ section {
   color: var(--grey);
 }
 
-/* =========================
-   DETAIL MODAL
-========================= */
-
+/* DETAIL PRODUK */
 .detail-modal {
   width: min(850px, 92%);
   max-height: 90vh;
@@ -591,25 +431,13 @@ section {
   justify-content: center;
   padding: 18px;
   min-height: 420px;
-  background: radial-gradient(
-    ellipse at center,
-    #44382a,
-    #171512 75%
-  );
+  background: radial-gradient(ellipse at center,#44382a,#171512 75%);
 }
 
 .modal-gallery img {
   max-width: 100%;
   max-height: 390px;
   object-fit: contain;
-}
-
-.no-photo-message {
-  color: var(--gold-light);
-  font-size: 9px;
-  letter-spacing: 1.4px;
-  text-align: center;
-  padding: 16px;
 }
 
 .modal-details {
@@ -674,10 +502,7 @@ section {
   line-height: 1.8;
 }
 
-/* =========================
-   BRAND SIGNATURE
-========================= */
-
+/* LOGO TENGAH */
 .brand-signature {
   background:
     repeating-linear-gradient(
@@ -725,17 +550,16 @@ section {
   margin-top: 7px;
 }
 
-/* =========================
-   CONTACT
-========================= */
-
+/* KONTAK */
 .contact-section {
   text-align: center;
   padding: 75px 0;
   background-color: var(--ivory);
   background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 260'%3E%3Cg fill='none' stroke='%23B7ACA0' stroke-opacity='.19' stroke-width='1.1'%3E%3Cpath d='M25 230 C85 165 135 95 225 20'/%3E%3Cpath d='M75 175 C45 169 32 150 42 130 C65 135 83 151 75 175Z'/%3E%3Cpath d='M112 130 C82 123 74 101 88 84 C110 93 123 110 112 130Z'/%3E%3Cpath d='M150 88 C122 80 116 57 131 40 C153 49 163 68 150 88Z'/%3E%3C/g%3E%3C/svg%3E");
-  background-size: 290px;
+    linear-gradient(rgba(250,249,246,.91),rgba(250,249,246,.91)),
+    url("assets/tobacco-leaf-texture.png");
+  background-size: auto, 620px;
+  background-repeat: repeat;
 }
 
 .contact-section .section-description {
@@ -754,10 +578,15 @@ section {
   border-radius: 3px 13px 3px 13px;
 }
 
-/* =========================
-   FOOTER
-========================= */
+.whatsapp-link {
+  display: inline-block;
+  background: #0e0f11;
+  color: #e2c27e !important;
+  padding: 13px 22px;
+  border-radius: 4px 13px 4px 13px;
+}
 
+/* FOOTER */
 footer {
   background: var(--black);
   color: var(--silver);
@@ -814,10 +643,7 @@ footer {
   color: var(--gold);
 }
 
-/* =========================
-   AGE GATE
-========================= */
-
+/* KONFIRMASI USIA */
 .age-gate {
   position: fixed;
   inset: 0;
@@ -909,10 +735,7 @@ footer {
   display: none !important;
 }
 
-/* =========================
-   RESPONSIVE
-========================= */
-
+/* TAMPILAN HP */
 @media(max-width:1000px) {
   .product-grid {
     grid-template-columns: repeat(3,minmax(0,1fr));
@@ -956,17 +779,7 @@ footer {
   }
 
   .hero-inner {
-    padding: 70px 15px;
-  }
-
-  .hero h1 {
-    font-size: 29px;
-    letter-spacing: .10em;
-  }
-
-  .hero-tagline {
-    font-size: 9px;
-    letter-spacing: .17em;
+    padding: 45px 15px;
   }
 
   section {
@@ -1025,24 +838,12 @@ footer {
     min-height: 380px;
   }
 }
-
-/* TEKSTUR DAUN TEMBAKAU PADA AREA TERANG */
-.light-texture,
-.catalog-section,
-.contact-section {
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 300'%3E%3Cg fill='none' stroke='%238a7049' stroke-opacity='.16' stroke-width='1.2'%3E%3Cpath d='M18 280Q150 175 337 20M55 235Q20 205 30 155Q78 163 100 198Q84 228 55 235ZM112 185Q76 148 94 100Q143 113 158 151Q145 180 112 185ZM178 131Q151 93 174 48Q220 67 231 102Q211 129 178 131ZM61 232Q121 228 169 190Q136 158 98 184M120 181Q184 174 235 139Q211 104 159 144M185 128Q247 118 302 76Q277 45 229 91'/%3E%3C/g%3E%3C/svg%3E");
-  background-repeat: repeat;
-  background-size: 300px 250px;
-}
 </style>
 </head>
 
 <body>
 
-<!-- =========================
-     GERBANG KONFIRMASI USIA
-========================= -->
-
+<!-- GERBANG KONFIRMASI USIA -->
 <div class="age-gate" id="ageGate">
   <div class="age-card">
     <div class="age-brand">
@@ -1076,10 +877,7 @@ footer {
   </div>
 </div>
 
-<!-- =========================
-     HEADER
-========================= -->
-
+<!-- HEADER -->
 <header>
   <div class="container nav">
     <a href="#beranda" class="logo">
@@ -1112,46 +910,25 @@ footer {
 
 <main>
 
-<!-- =========================
-     HERO
-========================= -->
-
+<!-- HEADLINE -->
 <section class="hero" id="beranda">
   <div class="hero-inner">
-    <svg class="hero-logo-leaf" viewBox="0 0 48 48"
-      fill="none" stroke="currentColor" stroke-width="1.3">
-      <path d="M8 39C10 18 25 7 41 7C40 25 28 40 8 39Z"/>
-      <path d="M9 39L36 12"/>
-      <path d="M17 31L16 20"/>
-      <path d="M24 24L23 14"/>
-    </svg>
-
-    <h1>Raciko Bacco</h1>
-
-    <div class="hero-tagline">
-      Crafted Tobacco Experience
-    </div>
-
+    <img
+      class="hero-brand-image"
+      src="assets/raciko-logo.png"
+      alt="Raciko Bacco — Crafted Tobacco Experience"
+    >
     <div class="hero-line"></div>
   </div>
 </section>
 
-<!-- =========================
-     KATALOG
-========================= -->
-
+<!-- KATALOG -->
 <section class="catalog-section" id="katalog">
   <div class="container">
     <div class="catalog-top">
       <div>
-        <div class="section-kicker">
-          DIREKTORI / 01
-        </div>
-
-        <h2 class="section-title">
-          Katalog Paket Siap Bakar
-        </h2>
-
+        <div class="section-kicker">DIREKTORI / 01</div>
+        <h2 class="section-title">Katalog Paket Siap Bakar</h2>
         <p class="section-description">
           Pilih produk untuk melihat foto, pilihan varian, jumlah batang, dan harga.
         </p>
@@ -1167,15 +944,10 @@ footer {
     </div>
 
     <div class="filter-list" id="filterList">
-      <button class="filter-btn active" data-filter="semua">
-        SEMUA
-      </button>
-      <button class="filter-btn" data-filter="produk">
-        PAKET SIAP BAKAR
-      </button>
-      <button class="filter-btn" data-filter="segera">
-        SEGERA HADIR
-      </button>
+      <button class="filter-btn active" data-filter="semua">SEMUA</button>
+      <button class="filter-btn" data-filter="produk">PAKET SIAP BAKAR</button>
+      <button class="filter-btn" data-filter="segera">SEGERA HADIR</button>
+      <button class="filter-btn" data-filter="perlengkapan">PERLENGKAPAN</button>
     </div>
 
     <div class="result-count" id="resultCount">
@@ -1190,10 +962,7 @@ footer {
   </div>
 </section>
 
-<!-- =========================
-     LOGO RB DI TENGAH
-========================= -->
-
+<!-- LOGO RB DI TENGAH -->
 <section class="brand-signature">
   <div class="signature-inner">
     <svg class="signature-leaf" viewBox="0 0 48 48"
@@ -1205,59 +974,44 @@ footer {
     </svg>
 
     <div class="signature-monogram">RB</div>
-
-    <div class="signature-name">
-      Raciko Bacco
-    </div>
-
-    <div class="signature-tagline">
-      Crafted Tobacco Experience
-    </div>
+    <div class="signature-name">Raciko Bacco</div>
+    <div class="signature-tagline">Crafted Tobacco Experience</div>
   </div>
 </section>
 
-<!-- =========================
-     KONTAK
-========================= -->
-
+<!-- KONTAK DAN WHATSAPP -->
 <section class="contact-section light-texture" id="kontak">
   <div class="container">
-    <div class="section-kicker">
-      INFORMASI
-    </div>
-
-    <h2 class="section-title">
-      Kontak & Informasi
-    </h2>
+    <div class="section-kicker">INFORMASI</div>
+    <h2 class="section-title">Kontak & Informasi</h2>
 
     <p class="section-description">
       Informasi pengelola direktori dapat ditambahkan
       pada bagian ini setelah data kontak tersedia.
     </p>
 
-    <div class="contact-note">
-      Raciko Bacco
-    </div>
+    <div class="contact-note">Raciko Bacco</div>
+
+    <a
+      class="contact-note whatsapp-link"
+      href="https://wa.me/6285186077469"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      WhatsApp Bisnis: +62 851-8607-7469
+    </a>
   </div>
 </section>
 
 </main>
 
-<!-- =========================
-     FOOTER
-========================= -->
-
+<!-- FOOTER -->
 <footer>
   <div class="container">
     <div class="footer-top">
       <div>
-        <div class="footer-brand">
-          Raciko Bacco
-        </div>
-
-        <div class="footer-tagline">
-          Crafted Tobacco Experience
-        </div>
+        <div class="footer-brand">Raciko Bacco</div>
+        <div class="footer-tagline">Crafted Tobacco Experience</div>
       </div>
 
       <div class="footer-links">
@@ -1268,9 +1022,7 @@ footer {
     </div>
 
     <div class="footer-bottom">
-      <p class="gold-text">
-        PERINGATAN KESEHATAN
-      </p>
+      <p class="gold-text">PERINGATAN KESEHATAN</p>
 
       <p>
         Merokok dan paparan asap rokok berbahaya
@@ -1288,17 +1040,12 @@ footer {
 
       <br>
 
-      <p>
-        © 2026 Raciko Bacco. Hak cipta dilindungi.
-      </p>
+      <p>© 2026 Raciko Bacco. Hak cipta dilindungi.</p>
     </div>
   </div>
 </footer>
 
-<!-- =========================
-     JENDELA DETAIL PRODUK
-========================= -->
-
+<!-- JENDELA DETAIL PRODUK -->
 <dialog class="detail-modal" id="detailModal">
   <button
     class="modal-close"
@@ -1312,14 +1059,8 @@ footer {
     <div class="modal-gallery" id="modalGallery"></div>
 
     <div class="modal-details">
-      <div class="modal-category" id="modalCategory">
-        KATEGORI
-      </div>
-
-      <h2 id="modalTitle">
-        Nama Informasi
-      </h2>
-
+      <div class="modal-category" id="modalCategory">KATEGORI</div>
+      <h2 id="modalTitle">Nama Informasi</h2>
       <p class="modal-description" id="modalDescription">
         Deskripsi informasi.
       </p>
@@ -1327,20 +1068,14 @@ footer {
       <div class="modal-variants" id="modalVariants"></div>
 
       <div class="modal-disclaimer">
-        Foto produk dan pilihan varian mengikuti informasi yang tersedia.
+        Foto dan keterangan mengikuti informasi produk yang tersedia.
       </div>
     </div>
   </div>
 </dialog>
 
-<!-- =========================
-     JAVASCRIPT
-========================= -->
-
 <script>
-
 /* MENU HP */
-
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
 
@@ -1356,9 +1091,7 @@ document.querySelectorAll(".nav-links a").forEach(link => {
   });
 });
 
-
-/* KATALOG PRODUK DARI PRICE LIST */
-
+/* DATA KATALOG */
 const products = [
   {
     name: "Paket Siap Bakar Surya",
@@ -1374,7 +1107,7 @@ const products = [
   {
     name: "Paket Siap Bakar Marlboro Merah",
     category: "produk",
-    image: "			assets/mar-merah.png.png.png.png",
+    image: "assets/mar-merah.png.png",
     description: "Paket siap bakar Marlboro Merah dan Marlboro Merah Premium.",
     variants: [
       ["Marlboro Merah", "16 batang", "Rp 8.000"],
@@ -1404,6 +1137,7 @@ const products = [
   {
     name: "Paket Siap Bakar Dunhill",
     category: "produk",
+    image: "assets/dunhill.jpeg",
     description: "Paket siap bakar Dunhill.",
     variants: [
       ["Dunhill", "22 batang", "Rp 15.000"]
@@ -1422,6 +1156,7 @@ const products = [
   {
     name: "Paket Siap Bakar Sampoerna Menthol",
     category: "produk",
+    image: "assets/samthol.jpeg",
     description: "Paket siap bakar Sampoerna Menthol.",
     variants: [
       ["Sampoerna Menthol", "16 batang", "Rp 12.000"],
@@ -1431,6 +1166,7 @@ const products = [
   {
     name: "Paket Siap Bakar Esse Double Change",
     category: "produk",
+    image: "assets/esse.jpeg",
     description: "Paket siap bakar Esse Double Change.",
     variants: [
       ["Esse Double Change", "22 batang", "Rp 15.000"],
@@ -1440,7 +1176,7 @@ const products = [
   {
     name: "Paket Siap Bakar Matcha Kuro / Shiro",
     category: "produk",
-    image: "	assets/shiro-kuro.png.png",
+    image: "assets/shiro-kuro.png.png",
     description: "Paket siap bakar Matcha Kuro / Shiro.",
     variants: [
       ["Matcha Kuro / Shiro", "16 batang", "Rp 12.000"],
@@ -1458,13 +1194,33 @@ const products = [
   {
     name: "Alat linting siap pakai",
     category: "segera",
+    image: "assets/alat.png",
     description: "Alat linting siap pakai. Informasi produk akan diperbarui saat tersedia.",
     variants: [
       ["Alat linting siap pakai", "Segera hadir", ""]
     ]
+  },
+  {
+    name: "Filter",
+    category: "perlengkapan",
+    image: "assets/filter.png",
+    description: "Foto produk filter. Harga belum tercantum pada price list yang diberikan.",
+    variants: [
+      ["Filter", "Informasi harga belum tersedia", ""]
+    ]
+  },
+  {
+    name: "Marlboro Filter Black",
+    category: "produk",
+    image: "assets/marlboro-filter-black.png",
+    description: "Foto produk Marlboro Filter Black. Harga untuk nama produk ini belum tercantum pada price list.",
+    variants: [
+      ["Marlboro Filter Black", "Informasi harga belum tersedia", ""]
+    ]
   }
 ];
 
+/* CARI DAN FILTER KATALOG */
 const grid = document.getElementById("productGrid");
 const filterButtons = [...document.querySelectorAll(".filter-btn")];
 const searchInput = document.getElementById("searchInput");
@@ -1505,12 +1261,16 @@ function drawProducts() {
 
       <div class="product-info">
         <div class="product-category">
-          ${product.category === "segera" ? "SEGERA HADIR" : "PAKET SIAP BAKAR"}
+          ${
+            product.category === "segera"
+              ? "SEGERA HADIR"
+              : product.category === "perlengkapan"
+                ? "PERLENGKAPAN"
+                : "PAKET SIAP BAKAR"
+          }
         </div>
 
-        <h3 class="product-name">
-          ${product.name}
-        </h3>
+        <h3 class="product-name">${product.name}</h3>
 
         <span class="product-action">
           ${product.category === "segera" ? "Informasi produk" : "Lihat varian ↗"}
@@ -1547,9 +1307,7 @@ filterButtons.forEach(button => {
 
 searchInput.addEventListener("input", drawProducts);
 
-
 /* DETAIL PRODUK */
-
 const detailModal =
   document.getElementById("detailModal");
 
@@ -1563,7 +1321,9 @@ function openProduct(product) {
   document.getElementById("modalCategory").textContent =
     product.category === "segera"
       ? "SEGERA HADIR"
-      : "PAKET SIAP BAKAR";
+      : product.category === "perlengkapan"
+        ? "PERLENGKAPAN"
+        : "PAKET SIAP BAKAR";
 
   document.getElementById("modalDescription").textContent =
     product.description;
@@ -1597,9 +1357,7 @@ detailModal.addEventListener("click", event => {
 
 drawProducts();
 
-
 /* KONFIRMASI USIA */
-
 const ageGate =
   document.getElementById("ageGate");
 
@@ -1624,9 +1382,7 @@ function getLocalDate() {
 
 birthDate.max = getLocalDate();
 
-
 /* Status deklarasi hanya berlaku selama sesi browser */
-
 if (
   sessionStorage.getItem("rb_age_declaration") === "passed"
 ) {
@@ -1646,9 +1402,7 @@ ageForm.addEventListener("submit", event => {
     birthDate.value.split("-").map(Number);
 
   const today = new Date();
-
-  const birth =
-    new Date(year, month - 1, day);
+  const birth = new Date(year, month - 1, day);
 
   if (
     birth.getFullYear() !== year ||
@@ -1661,8 +1415,7 @@ ageForm.addEventListener("submit", event => {
     return;
   }
 
-  let age =
-    today.getFullYear() - year;
+  let age = today.getFullYear() - year;
 
   if (
     today.getMonth() + 1 < month ||
@@ -1686,7 +1439,6 @@ ageForm.addEventListener("submit", event => {
       "Akses tidak tersedia bagi pengunjung di bawah usia 21 tahun.";
   }
 });
-
 </script>
 
 </body>
